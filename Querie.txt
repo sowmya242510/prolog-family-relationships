@@ -1,0 +1,88 @@
+-------------------------------
+SAMPLE QUERIES AND OUTPUT
+-------------------------------
+
+1. Children of Mary
+?- child(X, mary).
+Output:
+X = lisa ;
+X = mike.
+
+
+2. Parent of John
+?- parent(john, X).
+Output:
+X = mary ;
+X = paul.
+
+
+3. Check if Mary and Paul are siblings
+?- sibling(mary, paul).
+Output:
+true.
+
+
+4. Find siblings of Mary
+?- sibling(X, mary).
+Output:
+X = paul.
+
+
+5. Check grandparent relationship
+?- grandparent(john, lisa).
+Output:
+true.
+
+
+6. Find grandchildren of John
+?- grandparent(john, X).
+Output:
+X = lisa ;
+X = mike ;
+X = susan ;
+X = david.
+
+
+7. Check cousin relationship
+?- cousin(lisa, susan).
+Output:
+true.
+
+
+8. Find cousins of Lisa
+?- cousin(X, lisa).
+Output:
+X = susan ;
+X = david.
+
+
+9. Check descendant (recursive)
+?- descendant(anna, john).
+Output:
+true.
+
+
+10. List all descendants of John
+?- descendant(X, john).
+Output:
+X = mary ;
+X = paul ;
+X = lisa ;
+X = mike ;
+X = susan ;
+X = david ;
+X = anna ;
+X = emma ;
+X = chris.
+
+
+11. Check uncle relationship
+?- uncle(paul, anna).
+Output:
+true.
+
+
+12. Check aunt relationship
+?- aunt(mary, susan).
+Output:
+true.
